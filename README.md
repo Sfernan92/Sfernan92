@@ -90,19 +90,57 @@ Mi objetivo es **seguir creciendo profesionalmente en el ámbito del desarrollo 
 
 ## 💻 Tech Stack:
 
-### 🎨 Frontend
+<div align="center">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=react&theme=dark&animate=true" alt="React" width="65" height="65" />
+  &nbsp;&nbsp;
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=java&theme=dark&animate=true" alt="Java" width="65" height="65" />
+  &nbsp;&nbsp;
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=python&theme=dark&animate=true" alt="Python" width="65" height="65" />
+  &nbsp;&nbsp;
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=docker&theme=dark&animate=true" alt="Docker" width="65" height="65" />
+</div>
 
-[![Tecnologías frontend](https://skillicons.dev/icons?i=html,css,js,ts,angular,react,tailwind)](https://skillicons.dev)
+<br/>
 
-### ⚙️ Backend y bases de datos
+<table align="center">
+  <tr>
+    <td align="right" width="180"><b>🎨 Frontend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,react,tailwind" alt="HTML, CSS, JavaScript, TypeScript, Angular, React y Tailwind CSS" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>⚙️ Backend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=java,spring,python,symfony" alt="Java, Spring Boot, Python y Symfony" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>🗄️ Bases de datos</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="MySQL y PostgreSQL" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>🛠️ Herramientas</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,docker" alt="Git, GitHub y Docker" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>🎨 Diseño</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=figma,ps" alt="Figma y Adobe Photoshop" />
+      <img src="https://img.shields.io/badge/Canva-00C4CC?logo=canva&logoColor=white" alt="Canva" />
+    </td>
+  </tr>
+</table>
 
-[![Tecnologías backend y bases de datos](https://skillicons.dev/icons?i=java,spring,python,symfony,mysql,postgres)](https://skillicons.dev)
+<div align="center">
 
-### 🛠️ Herramientas y diseño
+También utilizo **Canva** y otras herramientas de Adobe para tareas de diseño. ✨
 
-[![Herramientas de desarrollo y diseño](https://skillicons.dev/icons?i=git,github,docker,figma,ps)](https://skillicons.dev)
-
-También utilizo **Canva** y otras herramientas de Adobe para tareas de diseño.
+</div>
 
 ---
 
