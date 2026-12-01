@@ -131,7 +131,7 @@ Mi objetivo es **seguir creciendo profesionalmente en el ámbito del desarrollo 
     <td align="right"><b>🎨 Diseño</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=figma,ps" alt="Figma y Adobe Photoshop" />
-      <img src="https://img.shields.io/badge/Canva-00C4CC?logo=canva&logoColor=white" alt="Canva" />
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=canva&theme=dark" width="48" height="48" alt="Canva" />
     </td>
   </tr>
 </table>
