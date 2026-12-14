@@ -90,15 +90,25 @@ Mi objetivo es **seguir creciendo profesionalmente en el ámbito del desarrollo 
 
 ## 💻 Tech Stack:
 
-<div align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=react&theme=dark&animate=true" alt="React" width="65" height="65" />
+<h3 align="center">🌱 Aprendiendo actualmente</h3>
+
+<p align="center">
+  <img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/react.svg" alt="React" width="65" height="65" />
   &nbsp;&nbsp;
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=java&theme=dark&animate=true" alt="Java" width="65" height="65" />
+  <img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/angular.svg" alt="Angular" width="65" height="65" />
   &nbsp;&nbsp;
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=python&theme=dark&animate=true" alt="Python" width="65" height="65" />
+  <img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/python.svg" alt="Python" width="65" height="65" />
   &nbsp;&nbsp;
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=docker&theme=dark&animate=true" alt="Docker" width="65" height="65" />
-</div>
+  <img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/docker.svg" alt="Docker" width="65" height="65" />
+  &nbsp;&nbsp;
+  <img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/postgresql.svg" alt="PostgreSQL" width="65" height="65" />
+  &nbsp;&nbsp;
+    <img src="https://thanhnguyxnorg.github.io/Techstack-Studio/icons/animated/pandas.svg" alt="Pandas" width="65" height="65" />
+</p>
+
+<p align="center">
+  React · Angular · Python · Docker · PostgreSQL · Pandas
+</p>
 
 <br/>
 
@@ -130,9 +140,8 @@ Mi objetivo es **seguir creciendo profesionalmente en el ámbito del desarrollo 
   <tr>
     <td align="right"><b>🎨 Diseño</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=figma,ps" alt="Figma y Adobe Photoshop" />
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=canva&theme=dark" width="48" height="48" alt="Canva" />
-    </td>
+      <img src="https://skill-icons-v2.vercel.app/api/icons?i=figma,photoshop,canva" alt="Figma, Adobe Photoshop y Canva" />
+     </td>
   </tr>
 </table>
 
