@@ -153,6 +153,25 @@ También utilizo **Canva** y otras herramientas de Adobe para tareas de diseño.
 
 ---
 
+## 💻 GitHub Activity | Actividad y tecnologías
+
+<div align="center">
+
+<!-- Lenguajes más utilizados -->
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sfernan92&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=080D24&title_color=00E5FF&text_color=EAF2FF" />
+
+<!-- Racha de contribuciones -->
+<img height="165" src="https://streak-stats.demolab.com?user=Sfernan92&hide_border=true&border_radius=12&background=080D24&ring=00E5FF&fire=FF35D3&currStreakLabel=00E5FF&sideLabels=EAF2FF&dates=9AA7C7&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=27345C" />
+
+<br/>
+
+<!-- Gráfico de contribuciones -->
+<img width="95%" src="https://gitshine.com/graph?username=Sfernan92&bg_color=080D24&color=EAF2FF&line=00E5FF&point=FF35D3&area=true&hide_border=true&radius=12" />
+
+</div>
+
+---
+
 ## 📫 Contacto
 - ✉️ Email: `sandriita_92@hotmail.com`  
 - 💼 LinkedIn: `www.linkedin.com/in/sandrafernández`  
