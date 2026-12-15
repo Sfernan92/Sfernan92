@@ -153,7 +153,7 @@ También utilizo **Canva** y otras herramientas de Adobe para tareas de diseño.
 
 ---
 
-## 💻 GitHub Activity | Actividad y tecnologías
+## 💻 Actividad en GitHub y tecnologías
 
 <div align="center">
 
